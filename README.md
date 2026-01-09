@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi!
+I know why you're here... and no, I don't have the answers 🫣 but I do have the faith 💕
 
 <!--
 **FivelSystems/FivelSystems** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
